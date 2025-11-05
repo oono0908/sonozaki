@@ -15,22 +15,22 @@ import htmlmin from 'gulp-htmlmin';
 const sass = gulpSass(dartSass);
 
 const src = {
-  root: './src/suit-site',
-  pug: ['./src/suit-site/pug/**/*.pug', '!src/pug/**/_*.pug'],
-  pugbase: './src/suit-site/pug',
-  pugwatch: 'src/suit-site/pug/**/*.pug',
-  sass: ['./src/suit-site/sass/**/*.scss'],
-  sasswatch: './src/suit-site/sass/**/*.scss',
-  img:'./src/suit-site/img/**/*',
-  js: './src/suit-site/js/**/*.js'
+  root: './src/sonozaki',
+  pug: ['./src/sonozaki/pug/**/*.pug', '!src/pug/**/_*.pug'],
+  pugbase: './src/sonozaki/pug',
+  pugwatch: 'src/sonozaki/pug/**/*.pug',
+  sass: ['./src/sonozaki/sass/**/*.scss'],
+  sasswatch: './src/sonozaki/sass/**/*.scss',
+  img:'./src/sonozaki/img/**/*',
+  js: './src/sonozaki/js/**/*.js'
 };
  
 const dest = {
   root: './dest/',
-  pug: './dest/suit-site/',
-  css: './dest/suit-site/css/',
-  img: './dest/suit-site/img/',
-  js: './dest/suit-site/js/'
+  pug: './dest/sonozaki/',
+  css: './dest/sonozaki/css/',
+  img: './dest/sonozaki/img/',
+  js: './dest/sonozaki/js/'
 };
 
 const img_task = () => (
@@ -90,7 +90,7 @@ const server_task = () => {
     server: {
       baseDir: dest.root,
     },
-    startPath: '/suit-site/',
+    startPath: '/sonozaki/',
   });
 }
  

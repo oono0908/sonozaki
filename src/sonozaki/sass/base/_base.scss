@@ -1,0 +1,18 @@
+@use "../global" as *;
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: $base-font;
+  box-sizing: border-box;
+}
+
+// PCでは電話番号のクリックを無効にする
+a[href^="tel:"] {
+  pointer-events: none;
+  @include mq("md") {
+    pointer-events: auto;
+  }
+}
+
