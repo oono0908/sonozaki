@@ -1,130 +1,151 @@
 @use "../base/base";
 @use "../global" as *;
 
-body.is-fixed {
-  position: fixed;
-  inset: 0;
-  width: 100%;
-  overflow: hidden;
-}
-
 .header {
-  height: 95px;
+  height: 56px;
   position: fixed;
   z-index: $header;
   width: 100%;
   top: 0;
   left: 0;
-  background-color: transparent;
+  background-image: linear-gradient(to right, #4b6cb7, #182848);
+  @include mq("md"){
+    height: 80px;
+  }
 }
 
 .header__inner {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-start;
   height: inherit;
   width: 100%;
+  padding: 15px 20px;
+  @include mq("md"){
+    padding: 26px 40px;
+    justify-content: flex-start;
+  }
 }
 
-.header__title {
-  width: 171px;
-  margin-left: 22px;
+.header__logo {
+  width: 120px;
+  @include mq("md"){
+    width: 136px;
+  }
 }
 
-.header__items {
-  display: flex;
-  align-items: center;
-  height: inherit;
+.header__nav-list {
+  @include mq("md"){
+    display: flex;
+    align-items: center;
+    margin-left: 30px;
+    transform: skew(-40deg);
+  }
 }
 
-.header__item {
-  height: inherit;
+.header__nav-item {
+    @include mq("md"){
+      padding: 0 28px;
+      &:hover {
+        .header__nav-link {
+          opacity: 0.7;
+        }
+        .header__nav-link-sub {
+          opacity: 0.7;
+      }
+    }
+  }
 }
 
-.header__link {
-  font-size: 18px;
-  line-height: 1.313;
-  color: $skin;
-  font-size: $medium;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  height: inherit;
-  font-family: "Cormorant", sans-serif;
-  column-gap: 55px;
+.header__nav-item:first-child {
+  @include mq("md"){
+    padding-left: 0;
+  }
 }
 
-.header__item:not(:first-child) {
-  margin-left: 60px;
+.header__nav-item:not(:first-child) {
+  @include mq("md"){
+    border-left: 1px solid $white;
+  }
 }
 
-.header__contact-btn {
-  width: 121px;
-  margin-right: 22px;
+.header__nav-link {
+  @include mq("md"){
+    transition: 0.3s;
+    font-size: 16px;
+    color: $white;
+    cursor: pointer;
+    display: inline-block;
+    transform: skew(40deg);
+    white-space: nowrap;
+    width: 100%;
+  }
 }
 
-.header__contact-link {
-  color: $skin;
-  width: 100%;
-  height: inherit;
-  display: inline-block;
-  padding: 12px 0;
-  font-family: "Cormorant", sans-serif;
+.header__nav-link-sub {
+  @include mq("md"){
+    transition: 0.3s;
+    display: block;
+    color: $white;
+    font-weight: $regular;
+    font-size: 12px;
+    width: 100%;
+    text-align: center;
+  }
 }
 
 // hamberger
-.hamberger {
-  width: 25px;
+.header__hamburger {
+  width: 20px;
   height: 16px;
   position: relative;
-  margin-right: 15px;
   z-index: $hamberger;
   cursor: pointer;
 }
 
-.hamberger span {
+.header__hamburger-line {
   position: absolute;
-  width: 25px;
+  width: 20px;
   height: 2px;
-  background-color: $skin;
+  background-color: $white;
 }
 
-.hamberger span:first-child {
+.header__hamburger-line:first-child {
   top: 0;
   transition: 0.3s;
 }
 
-.hamberger span:nth-child(2) {
-  top: 8px;
+.header__hamburger-line:nth-child(2) {
+  top: 7px;
   transition: 0.3s;
 }
 
-.hamberger span:nth-child(3) {
-  top: 16px;
+.header__hamburger-line:nth-child(3) {
+  top: 14px;
   transition: 0.3s;
 }
 
-.hamberger.is-active span:first-child {
-  top: 15px;
+.header__hamburger.is-active .header__hamburger-line:first-child {
+  top: 7px;
   transform: rotate(45deg);
-  background-color: $skin;
+  background-color: $white;
 }
 
-.hamberger.is-active span:nth-child(2) {
+.header__hamburger.is-active .header__hamburger-line:nth-child(2) {
   opacity: 0;
 }
 
-.hamberger.is-active span:nth-child(3) {
-  top: 15px;
+.header__hamburger.is-active .header__hamburger-line:nth-child(3) {
+  top: 7px;
   transform: rotate(-45deg);
-  background-color: $skin;
+  background-color: $white;
 }
 
 // drawer
 .drawer {
   height: 100vh;
   width: 100%;
-  background-color: $gray2;
+  background-color: $blue;
   opacity: 0.8;
   position: absolute;
   top: 0;
@@ -142,7 +163,7 @@ body.is-fixed {
 }
 
 .drawer__link {
-  color: $skin;
+  color: $white;
   font-size: 18px;
   letter-spacing: 0.05em;
   text-align: center;
@@ -175,7 +196,7 @@ body.is-fixed {
 
 .drawer__contact-link {
   padding: 14px 0;
-  color: $skin;
+  color: $white;
   font-family: "Cormorant", sans-serif;
   width: 100%;
   height: inherit;

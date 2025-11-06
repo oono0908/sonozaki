@@ -2,7 +2,7 @@
 @use "../global" as *;
 
 .footer{
-  background-color: $gray2;
+  background-color: $white;
 }
 
 .footer__inner{
@@ -16,7 +16,6 @@
 
 .footer__text{
   text-align: center;
-  color: $skin;
 }
 
 

@@ -1,0 +1,1 @@
+$(function(){new Swiper(".mv__swiper",{loop:!0,effect:"fade",fadeEffect:{crossFade:!0},speed:800,autoplay:{delay:3e3,disableOnInteraction:!1}})});
