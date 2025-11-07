@@ -1,43 +1,56 @@
 header.header.js-header
   .header__inner
     .header__logo
-      img(src="/sonozaki/img/common/logo-white.svg" alt="株式会社 園崎組" width="120" height="26")
-    .header__nav.md-show
+      a.header__logo-link
+        img.header__logo-img(src="/sonozaki/img/common/logo-white.svg" alt="株式会社 園崎組" width="120" height="26")
+    .header__nav.lg-show
       ul.header__nav-list
         li.header__nav-item
-          a.header__nav-link(href="#") トップ
+          a.header__nav-link.js-header__nav-link(href="#top") トップ
             span.header__nav-link-sub TOP
         li.header__nav-item
-          a.header__nav-link(href="#") 事業内容
+          a.header__nav-link.js-header__nav-link(href="#service") 事業内容
             span.header__nav-link-sub SERVICES
         li.header__nav-item
-          a.header__nav-link(href="#") 園崎組について
+          a.header__nav-link.js-header__nav-link(href="#about") 園崎組について
             span.header__nav-link-sub ABOUT
         li.header__nav-item
-          a.header__nav-link(href="#") 園崎組の実績
+          a.header__nav-link.js-header__nav-link(href="#works") 園崎組の実績
             span.header__nav-link-sub WORKS
         li.header__nav-item
-          a.header__nav-link(href="#") 採用情報
+          a.header__nav-link.js-header__nav-link(href="#recruit") 採用情報
             span.header__nav-link-sub RECRUIT
         li.header__nav-item
-          a.header__nav-link(href="#") お問い合わせ
+          a.header__nav-link.js-header__nav-link(href="#contact") お問い合わせ
             span.header__nav-link-sub CONTACT
-    .header__hamburger.md-none
+    .header__hamburger.lg-none.js-header__hamburger
       span.header__hamburger-line
       span.header__hamburger-line
       span.header__hamburger-line
-  .drawer
-    .drawer__inner
-      ul.drawer__nav-list
-        li.drawer__nav-item
-          a.drawer__nav-link(href="#") トップ
-        li.drawer__nav-item
-          a.drawer__nav-link(href="#") 事業内容
-        li.drawer__nav-item
-          a.drawer__nav-link(href="#") 園崎組について
-        li.drawer__nav-item
-          a.drawer__nav-link(href="#") 園崎組の実績
-        li.drawer__nav-item
-          a.drawer__nav-link(href="#") 採用情報
-        li.drawer__nav-item
-          a.drawer__nav-link(href="#") お問い合わせ
+.drawer.js-drawer
+  .drawer__inner
+    ul.drawer__items
+      li.drawer__item
+        a.drawer__link.js-drawer__link(href="#top") 
+          span.drawer__link-text トップ
+          span.drawer__link-sub TOP
+      li.drawer__item
+        a.drawer__link.js-drawer__link(href="#service") 
+          span.drawer__link-text 事業内容
+          span.drawer__link-sub SERVICES
+      li.drawer__item
+        a.drawer__link.js-drawer__link(href="#about") 
+          span.drawer__link-text 園崎組について
+          span.drawer__link-sub ABOUT
+      li.drawer__item
+        a.drawer__link.js-drawer__link(href="#works") 
+          span.drawer__link-text 園崎組の実績
+          span.drawer__link-sub WORKS
+      li.drawer__item
+        a.drawer__link.js-drawer__link(href="#recruit") 
+          span.drawer__link-text 採用情報
+          span.drawer__link-sub RECRUIT
+      li.drawer__item
+        a.drawer__link.js-drawer__link(href="#contact") 
+          span.drawer__link-text お問い合わせ
+          span.drawer__link-sub CONTACT

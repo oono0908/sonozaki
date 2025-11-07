@@ -1,3 +1,23 @@
-section.about.js-scroll-top
-  .about__inner.inner
-    
+section#about.about.js-scroll-top
+  .about__inner
+    .service__img-wrapper.md-none
+      picture.service__picture
+        source(media="(min-width: 768px)" srcset="/sonozaki/img/top/service-pc.jpg")
+        img.service__img(src="/sonozaki/img/top/about-img.jpg" alt="多くの機械が工場の中で稼働している様子" width="335" height="248")
+    .about__body
+      .about__body-inner
+        .about__title.title
+          h2.about__title-main.title-main ABOUT
+          span.about__title-sub.title-sub 園崎組について
+        p.txt-sub.about__txt-sub 園崎組は埼玉県秩父市にて、主に土木工事にて社会基盤を支える企業になります。
+          br.lg-show
+          | また、自社工場において施工に必要とされる
+          br.lg-show
+          | 各種資材も生産しており、各業者に提供することで、
+          br.lg-show
+          |社会基盤の構築・整備に貢献しております。
+        a.common-button.common-button--about.common-button--blue(href="#")
+          span.common-button__link-text 詳しく見る
+          span.link-arrow.link-arrow--button
+        .about__body-img-wrapper.md-show
+          img.about__body-img(src="/sonozaki/img/top/about-img-pc.jpg" alt="ショベルカーが土を運んでいる様子" width="408" height="120")

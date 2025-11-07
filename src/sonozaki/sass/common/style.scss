@@ -3,17 +3,195 @@
 @use "header";
 @use "footer";
 
-// spでは表示
+// 各セクションのtitle
+
+.title-main{
+  font-size: 32px;
+  font-weight: $bold;
+  color: $black;
+  display: inline-block;
+  @include mq("md"){
+    font-size: 40px;
+  }
+  @include mq("lg"){
+    font-size: 48px;
+  }
+}
+
+.title-sub{
+  font-size: 20px;
+  font-weight: $bold;
+  color: $blue;
+  margin-left: 32px;
+  display: inline-block;
+  position: relative;
+  &::before{
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: -25px;
+    transform: translateY(-50%) rotate(-45deg);
+    width: 24px;
+    height: 1px;
+    background-color: $blue;
+    @include mq("md"){
+      width: 32px;
+      left: -32px;
+    }
+  }
+  @include mq("md"){
+    font-size: 22px;
+  }
+  @include mq("lg"){
+    font-size: 24px;
+  }
+}
+
+// 各セクションのtitle下のテキスト
+.txt-main{
+  font-size: 24px;
+  font-weight: $bold;
+  color: $black;
+  line-height: 1.3;
+  @include mq("md"){
+    font-size: 28px;
+    margin-top: 40px;
+  }
+  @include mq("lg"){
+    font-size: 32px;
+  }
+}
+
+// 各セクションの共通ボタン
+.common-button{
+  display: block;
+  width: 256px;
+  height: 44px;
+  background-color: $blue;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+  @include mq("md"){
+    font-size: 16px;
+    height: 55px;
+  }
+  @include mq("lg"){
+    height: 64px;
+  }
+}
+
+.common-button--blue{
+  @media (hover: hover) and (pointer: fine) {
+    &:hover {
+      background-color: $white;
+      border: 1px solid $blue;
+      & > .common-button__link-text{
+        color: $blue;
+      }
+      & > .link-arrow{
+        &::before{
+          background-color: $blue;
+        }
+        &::after{
+          background-color: $blue;
+        }
+      }
+    }
+  }
+}
+
+.common-button__link-text{
+  color: $white;
+  font-size: 14px;
+  font-weight: $regular;
+  position: relative;
+  display: inline-block;
+  @include mq("md"){
+    font-size: 16px;
+  }
+}
+
+.link-arrow{
+  width: 16px;
+  height: 10px;
+  display: inline-block;
+  position: relative;
+  margin-left: 15px;
+  &::before{
+    content: "";
+    position: absolute;
+    top: 20%;
+    left: 66%;
+    transform: rotate(45deg);
+    width: 6px;
+    height: 1px;
+    background-color: $white;
+  }
+  &::after{
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    width: 100%;
+    height: 1px;
+    background-color: $white;
+  }
+}
+
+#loadingOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.9);
+  display: grid;
+  place-items: center;
+  z-index: 9999;
+}
+
+.spinner {
+  width: 48px;
+  height: 48px;
+  border: 4px solid #ccc;
+  border-top-color: $purple;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+// 768px未満で表示
 .md-none{
   @include mq("md"){
     display: none !important;
   }
 }
 
-// pcで表示
+// 768px以上で表示
 .md-show{
   display: none !important;
   @include mq("md"){
     display: block !important;
+  }
+}
+
+// 1024px以上で表示
+.lg-show{
+  display: none !important;
+  @include mq("lg"){
+    display: block !important;
+  }
+}
+
+// 1024px未満で表示
+.lg-none{
+  display: block !important;
+  @include mq("lg"){
+    display: none !important;
   }
 }

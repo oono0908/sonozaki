@@ -1,2 +1,25 @@
-section.service
+section#service.service
   .service__inner.inner
+    .service__img-wrapper
+     picture.service__picture
+        source(media="(min-width: 768px)" srcset="/sonozaki/img/top/service-pc.jpg")
+        img.service__img(src="/sonozaki/img/top/service-img.jpg" alt="工場で2人の作業員が真剣に話し合いをしている様子" width="375" height="248")
+    .service__body
+      .service__body-inner
+        .service__title.title
+          h2.service__title-main.title-main SERVICES
+          span.service__title-sub.title-sub 事業内容
+        p.txt-main.service__txt-main 人々の生活基盤を
+          br
+          | 世界最高峰の技術で支える
+        p.txt-sub.service__txt-sub 私達のモットーは、 「社会基盤から世界をより良くする」こと。
+          br.lg-show
+          | そのために最前線で国家規模のプロフェクトに参画することもあれば、
+          br.lg-show
+          | 世界各国の技術者、研究者と共に次世代の建設機材の研究開発事業も
+          br.lg-show
+          | 同時に行うことで、業界の進化の促進を担っています。
+        a.common-button.common-button--service.common-button--blue(href="#")
+          span.common-button__link-text 事業内容を更に見る
+          span.link-arrow.link-arrow--button
+

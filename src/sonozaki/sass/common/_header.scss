@@ -9,33 +9,57 @@
   top: 0;
   left: 0;
   background-image: linear-gradient(to right, #4b6cb7, #182848);
-  @include mq("md"){
+  @include mq("md") {
+    height: 70px;
+  }
+  @include mq("lg") {
     height: 80px;
+  }
+
+  &.is-drawer-open {
+    background-image: none;
+    background-color: $blue;
   }
 }
 
 .header__inner {
   display: flex;
   align-items: center;
-  justify-content: flex-start;
+  justify-content: space-between;
   height: inherit;
   width: 100%;
   padding: 15px 20px;
-  @include mq("md"){
-    padding: 26px 40px;
+  @include mq("lg") {
+    padding: 18px 30px;
     justify-content: flex-start;
+  }
+  @include mq("lg") {
+    padding: 26px 40px;
   }
 }
 
 .header__logo {
   width: 120px;
-  @include mq("md"){
+  cursor: pointer;
+  transition: opacity 0.3s;
+  @media (hover: hover) and (pointer: fine) {
+    &:hover {
+      opacity: 0.7;
+    }
+  }
+  @include mq("md") {
     width: 136px;
   }
 }
 
+.header__nav {
+  @include mq("md") {
+    width: calc(100% - 136px);
+  }
+}
+
 .header__nav-list {
-  @include mq("md"){
+  @include mq("md") {
     display: flex;
     align-items: center;
     margin-left: 30px;
@@ -44,33 +68,33 @@
 }
 
 .header__nav-item {
-    @include mq("md"){
-      padding: 0 28px;
-      &:hover {
-        .header__nav-link {
-          opacity: 0.7;
-        }
-        .header__nav-link-sub {
-          opacity: 0.7;
+  @include mq("md") {
+    padding: 0 28px;
+    &:hover {
+      .header__nav-link {
+        opacity: 0.7;
+      }
+      .header__nav-link-sub {
+        opacity: 0.7;
       }
     }
   }
 }
 
 .header__nav-item:first-child {
-  @include mq("md"){
+  @include mq("md") {
     padding-left: 0;
   }
 }
 
 .header__nav-item:not(:first-child) {
-  @include mq("md"){
+  @include mq("md") {
     border-left: 1px solid $white;
   }
 }
 
 .header__nav-link {
-  @include mq("md"){
+  @include mq("md") {
     transition: 0.3s;
     font-size: 16px;
     color: $white;
@@ -83,7 +107,7 @@
 }
 
 .header__nav-link-sub {
-  @include mq("md"){
+  @include mq("md") {
     transition: 0.3s;
     display: block;
     color: $white;
@@ -99,7 +123,7 @@
   width: 20px;
   height: 16px;
   position: relative;
-  z-index: $hamberger;
+  // z-index: $hamberger;
   cursor: pointer;
 }
 
@@ -141,64 +165,51 @@
   background-color: $white;
 }
 
-// drawer
+/* =========================================================
+drawer
+========================================================= */
 .drawer {
   height: 100vh;
   width: 100%;
   background-color: $blue;
-  opacity: 0.8;
-  position: absolute;
+  position: fixed;
   top: 0;
   left: 0;
-  display: none;
-  z-index: $drawer;
-}
-
-.drawer__inner {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  height: inherit;
-  flex-direction: column;
-}
-
-.drawer__link {
-  color: $white;
-  font-size: 18px;
-  letter-spacing: 0.05em;
-  text-align: center;
-  display: inline-block;
-  width: 100%;
-  font-family: "Cormorant", sans-serif;
-  position: relative;
-  &::after {
-    content: "";
-    position: absolute;
-    left: -22px;
-    top: 50%;
-    transform: translateY(-50%);
-    width: 14px;
-    height: 14px;
-    background: url("/sonozaki/img/section-title-logo.svg") no-repeat center /
-      contain;
+  z-index: -100;
+  opacity: 0;
+  transition: opacity 0.3s;
+  &.is-active {
+    opacity: 1;
+    z-index: $drawer;
   }
 }
 
-.drawer__item:not(:first-child) {
-  margin-top: 50px;
-}
-
-.drawer__contact-btn {
-  width: 200px;
-  margin-top: 50px;
-  border-radius: 5px;
-}
-
-.drawer__contact-link {
-  padding: 14px 0;
-  color: $white;
-  font-family: "Cormorant", sans-serif;
+.drawer__inner {
+  height: 100%;
   width: 100%;
-  height: inherit;
-  display: inline-block;
+}
+
+.drawer__items {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  flex-direction: column;
+  row-gap: 43px;
+}
+
+.drawer__link-text {
+  font-size: 20px;
+  color: $white;
+  font-weight: $regular;
+  text-align: center;
+  display: block;
+}
+
+.drawer__link-sub {
+  font-size: 14px;
+  color: $white;
+  font-weight: $regular;
+  text-align: center;
+  display: block;
 }

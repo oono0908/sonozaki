@@ -12,3 +12,15 @@ $(function() {
     }
   });
 });
+
+// recruitセクションのタイトルボタンをホバーしたら画像を拡大
+$(function() {
+  $('.js-recruit__item-title').hover(
+    function() {
+      $(this).parent().find('.js-recruit__item-img-wrapper').css('transform', 'scale(1.05)');
+    },
+    function() {
+      $(this).parent().find('.js-recruit__item-img-wrapper').css('transform', 'scale(1)');
+    }
+  );
+});

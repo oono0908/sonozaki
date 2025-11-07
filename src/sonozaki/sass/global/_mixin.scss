@@ -1,0 +1,9 @@
+// pxをvwに変換する関数
+@function px-to-vw($px, $base: 1440px) {
+  @return ($px / $base) * 100vw;
+}
+
+// vwに応じて可変するようにmixinを作成
+@mixin clamp-px-vw($prop, $min-px, $pref-px, $max-px, $base: 1440px) {
+  #{$prop}: clamp($min-px, px-to-vw($pref-px, $base), $max-px);
+}

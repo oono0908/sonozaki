@@ -2,20 +2,122 @@
 @use "../global" as *;
 
 .footer{
-  background-color: $white;
+  background-color: $purple;
 }
 
 .footer__inner{
-  padding: 31px 0;
-  font-size: 14px;
+  padding: 40px 20px;
   @include mq("md"){
-    padding: 21px 0;
-    font-size: 14px;
+    padding: 85px 20px;
+    max-width: 1090px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row-reverse;
   }
 }
 
-.footer__text{
-  text-align: center;
+.footer__nav{
+  @include mq("md"){
+    width: 50%;
+    display: flex;
+    justify-content: flex-end;
+    column-gap: 75px;
+  }
 }
 
+.footer__nav-items{
+  @include mq("md"){
+    display: flex;
+    column-gap: 22px;
+  }
+}
 
+.footer__nav-items:not(:first-child){
+  margin-top: 64px;
+  @include mq("md"){
+    margin-top: 0;
+
+  }
+}
+
+.footer__nav-item{
+  list-style: none;
+  transition: opacity 0.3s;
+  @media (hover: hover) and (pointer: fine) {
+    &:hover {
+     opacity: 0.7;
+  }
+}
+}
+
+.footer__nav-item:not(:first-child){
+  margin-top: 24px;
+  @include mq("md"){
+    margin-top: 0;
+  }
+}
+
+.footer__nav-link{
+  text-decoration: none;
+  color: $white;
+  font-size: 14px;
+  font-weight: $regular;
+  display: inline-block;
+  transition: 0.3s;
+  @include mq("md"){
+    font-size: 16px;
+    writing-mode: vertical-rl;
+  }
+}
+
+.footer__info{
+  margin-top: 64px;
+  @include mq("md"){
+    margin-top: 0;
+    width: 50%;
+  }
+}
+
+.footer__logo{
+  width: 120px;
+}
+
+.footer__logo-link{
+  display: block;
+  transition: 0.3s;
+  &:hover{
+    opacity: 0.7;
+  }
+}
+
+.footer__info-items{
+  margin-top: 16px;
+}
+
+.footer__info-item{
+  list-style: none;
+  color: $white;
+  font-size: 14px;
+  font-weight: $regular;
+}
+
+.footer__info-item:not(:first-child){
+  margin-top: 16px;
+}
+
+.footer__copy{
+  background-color: $black;
+}
+
+.footer__copy-inner{
+  color: $white;
+  font-size: 12px;
+  font-weight: $regular;
+  padding:20px;
+  @include mq("md"){
+    max-width: 1090px;
+    margin: 0 auto;
+  }
+}
