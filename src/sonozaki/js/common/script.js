@@ -10,7 +10,7 @@ $(function () {
   function openDrawer() {
     $hamburger.addClass("is-active");
     $header.addClass("is-drawer-open");
-    $drawer.addClass("is-active")
+    $drawer.addClass("is-active");
     $body.css("overflow", "hidden");
     isDrawerOpen = true;
   }
@@ -27,7 +27,26 @@ $(function () {
   // ハンバーガーメニューのクリックイベント
   $hamburger.on("click", function (e) {
     e.stopPropagation();
-    isDrawerOpen ? closeDrawer() : openDrawer();
+
+    // クリックされたハンバーガーメニューが js-header--white 内にあるかチェック
+    const $clickedHeader = $(this).closest(".js-header");
+    const isWhiteHeader = $clickedHeader.hasClass("js-header--white");
+
+    if (!isDrawerOpen) {
+      openDrawer();
+      // js-header--white 内のハンバーガーをクリックした場合、ロゴを白色に切り替え
+      if (isWhiteHeader) {
+        const $logo = $clickedHeader.find(".js-header__logo-img");
+        $logo.attr("src", "/sonozaki/img/common/logo-white.svg");
+      }
+    } else {
+      closeDrawer();
+      // Drawerを閉じるときに js-header--white のロゴを黒色に戻す
+      if (isWhiteHeader) {
+        const $logo = $clickedHeader.find(".js-header__logo-img");
+        $logo.attr("src", "/sonozaki/img/common/logo-black.svg");
+      }
+    }
   });
 
   // Drawerの外側をクリックしたら閉じる
@@ -38,6 +57,11 @@ $(function () {
       !$(e.target).closest(".js-header__hamburger").length
     ) {
       closeDrawer();
+      // js-header--white のロゴを黒色に戻す
+      const $whiteHeaderLogo = $(".js-header--white .js-header__logo-img");
+      if ($whiteHeaderLogo.length) {
+        $whiteHeaderLogo.attr("src", "/sonozaki/img/common/logo-black.svg");
+      }
     }
   });
 
@@ -45,8 +69,15 @@ $(function () {
   $(".js-drawer__link").on("click", function (e) {
     e.preventDefault();
     const targetId = $(this).attr("href");
+
     if (targetId && targetId.startsWith("#")) {
       closeDrawer();
+      // js-header--white のロゴを黒色に戻す
+      const $whiteHeaderLogo = $(".js-header--white .js-header__logo-img");
+      if ($whiteHeaderLogo.length) {
+        $whiteHeaderLogo.attr("src", "/sonozaki/img/common/logo-black.svg");
+      }
+
       setTimeout(function () {
         const $target = $(targetId);
         if ($target.length) {
@@ -77,7 +108,8 @@ $(function () {
     setTimeout(function () {
       const $target = $(targetId);
       if ($target.length) {
-        const headerHeight = $(".js-header").outerHeight() + 70;
+        const headerHeight = $(".js-header").outerHeight();
+        console.log(headerHeight);
         const targetPosition = $target.offset().top - headerHeight;
         $("html, body").animate(
           {
@@ -102,4 +134,18 @@ $(function () {
 $(window).on("load", function () {
   // ページの全てのリソース読み込み完了でフェードアウト
   $("#loadingOverlay").fadeOut(600);
+});
+
+// headerがmvを超えた時のheader--whiteの表示
+$(function () {
+  const $window = $(window);
+  const $headerWhite = $(".js-header--white");
+  const mvHeight = $(".js-mv").outerHeight();
+
+  $window.on("scroll", function () {
+    const scrollTop = $window.scrollTop();
+    const isActive = scrollTop > mvHeight;
+
+    $headerWhite.toggleClass("is-active", isActive);
+  });
 });
