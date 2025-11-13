@@ -1,34 +1,32 @@
-section#works.works
+section#works.works.scrollReveal(aria-labelledby="works-heading")
   .works__inner.inner
     .works__upper-content
       .works__title.title
-        h2.works__title-main.title-main WORKS
-        span.works__title-sub.title-sub 園崎組の実績
-      p.txt-main.works__txt-main 社会を基礎から、
-        br.md-none
-        | 変革してきたプロジェクト
+        h2#works-heading.works__title-main.title-main WORKS
+        span.works__title-sub.title-sub(aria-label="園崎組の実績") 園崎組の実績
+      p.txt-main.works__txt-main 社会を基礎から、変革してきたプロジェクト
       p.txt-sub.works__txt-sub 創業以來より培われた確かな技術力で社会を変革する様々な案件を手掛けてきました。
-        br.md-show
+        br
         | その一部を紹介させていただきます。
     ul.works__cards
       li.works__card 
         .works__img-wrapper
-          span.works__img-tag 01
+          span.works__img-tag(aria-hidden="true") 01
           picture
-            source(media="(min-width: 768px)" srcset="/sonozaki/img/top/works01-pc.jpg")
-            img.works__img(src="/sonozaki/img/top/works01.jpg" alt="工場で機会が金属を加工している様子" width="375" height="160")
+            source(media="(min-width: 768px)" srcset="/sonozaki/img/top/works01-pc.jpg" width="472" height="240")
+            img.works__img(src="/sonozaki/img/top/works01-sp.jpg" alt="工場で機械が金属を加工している様子" width="375" height="160" loading="lazy")
         .works__card-body
           h3.works__card-title 施工実績 
           p.works__card-txt 東南アジア某国での国家規模のプロジェクトに参画した際の園崎組のプロジェクトストーリーを記載しています。
       li.works__card
         .works__img-wrapper
-          span.works__img-tag 02
+          span.works__img-tag(aria-hidden="true") 02
           picture
-            source(media="(min-width: 768px)" srcset="/sonozaki/img/top/works02-pc.jpg")
-            img.works__img(src="/sonozaki/img/top/works02.jpg" alt="工場でクレーン機械が稼働している様子" width="375" height="160")
+            source(media="(min-width: 768px)" srcset="/sonozaki/img/top/works02-pc.jpg" width="472" height="240")
+            img.works__img(src="/sonozaki/img/top/works02-sp.jpg" alt="工場でクレーン機械が稼働している様子" width="375" height="160" loading="lazy")
         .works__card-body
           h3.works__card-title 商品納入実績
           p.works__card-txt 土木・建設資材のプロフェッショナルとして、現場で必要となる各種資材を提供しています。
-    a.common-button.common-button--works.common-button--blue(href="#")
+    a.common-button.common-button--works.common-button--blue(href="#" aria-label="実績一覧を見る")
       span.common-button__link-text 実績一覧を見る
-      span.link-arrow.link-arrow--button
+      span.link-arrow.link-arrow--button(aria-hidden="true")

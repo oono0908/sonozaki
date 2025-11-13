@@ -1,39 +1,39 @@
 
-<div class="mv js-mv" id="top">
+<section class="mv js-mv" id="top" aria-labelledby="mv-heading">
   <div class="mv__inner">
-    <div class="swiper mv__swiper">
+    <div class="swiper mv__swiper" aria-label="メインビジュアルスライダー" role="region">
       <div class="swiper-wrapper mv__wrapper">
-        <div class="swiper-slide mv__slide">
+        <div class="swiper-slide mv__slide" role="group" aria-label="スライド1">
           <picture class="mv__picture">
-            <source media="(min-width: 768px)" srcset="/sonozaki/img/top/mv01-pc.png"/><img class="mv__img" src="/sonozaki/img/top/mv01.png" alt="ビルの上で作業員が作業している様子" width="375" height="611"/>
+            <source media="(min-width: 768px)" srcset="/sonozaki/img/top/mv01-pc.png" width="1366" height="668"/><img class="mv__img" src="/sonozaki/img/top/mv01-sp.png" alt="ビルの上で作業員が作業している様子" width="375" height="611" loading="lazy"/>
           </picture>
         </div>
-        <div class="swiper-slide mv__slide">
+        <div class="swiper-slide mv__slide" role="group" aria-label="スライド2">
           <picture class="mv__picture">
-            <source media="(min-width: 768px)" srcset="/sonozaki/img/top/mv02-pc.png"/><img class="mv__img" src="/sonozaki/img/top/mv02.png" alt="地下鉄の建設現場で作業している様子" width="375" height="611"/>
+            <source media="(min-width: 768px)" srcset="/sonozaki/img/top/mv02-pc.png" width="1366" height="668"/><img class="mv__img" src="/sonozaki/img/top/mv02-sp.png" alt="地下鉄の建設現場で作業している様子" width="375" height="611" loading="lazy"/>
           </picture>
         </div>
-        <div class="swiper-slide mv__slide">
+        <div class="swiper-slide mv__slide" role="group" aria-label="スライド3">
           <picture class="mv__picture">
-            <source media="(min-width: 768px)" srcset="/sonozaki/img/top/mv03-pc.png"/><img class="mv__img" src="/sonozaki/img/top/mv03.png" alt="男性が建設用の機械を操作している様子" width="375" height="611"/>
+            <source media="(min-width: 768px)" srcset="/sonozaki/img/top/mv03-pc.png" width="1366" height="668"/><img class="mv__img" src="/sonozaki/img/top/mv03-sp.png" alt="男性が建設用の機械を操作している様子" width="375" height="611" loading="lazy"/>
           </picture>
         </div>
       </div>
     </div>
     <div class="mv__title">
-      <h1 class="mv__title-main">CHALLEMGE<br/>FROM <br class="md-none"/>THE BOTTOM</h1>
+      <h1 class="mv__title-main" id="mv-heading">CHALLENGE <br/>FROM <br class="md-none"/>THE BOTTOM</h1>
       <p class="mv__title-sub"><span class="mv__title-sub-text">社会の基礎を支え</span></p>
       <p class="mv__title-sub"> <span class="mv__title-sub-text">基礎から世界を変革する建設会社</span></p>
     </div>
-    <div class="mv__news">
+    <aside class="mv__news" aria-label="お知らせ">
       <div class="mv__news-inner">
         <div class="mv__news-tag">NEWS</div>
         <div class="mv__news-center-box">
-          <div class="mv__news-date">2025.11.05</div>
+          <time class="mv__news-date" datetime="2025-11-05">2025.11.05</time>
           <div class="mv__news-category">お知らせ</div>
           <div class="mv__news-title">新サイトを公開しました。</div>
-        </div><a class="mv__news-link-text md-show" href="#"> </a>
+        </div><a class="mv__news-link-text md-show" href="#" aria-label="お知らせの詳細を見る"> </a>
       </div>
-    </div>
+    </aside>
   </div>
-</div>
+</section>

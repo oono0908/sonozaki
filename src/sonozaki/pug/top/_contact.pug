@@ -1,17 +1,17 @@
-#contact.contact
+section#contact.contact.scrollReveal(aria-labelledby="contact-heading")
   .contact__inner
     .contact__title.title
-      h2.contact__title-main.title-main CONTACT
-      span.contact__title-sub.title-sub お問い合わせ
+      h2#contact-heading.contact__title-main.title-main CONTACT
+      span.contact__title-sub.title-sub(aria-label="お問い合わせ") お問い合わせ
     p.txt-sub.contact__txt-sub 園崎組では一般的な施工から特注部品、機械の開発・製造まで一貫して対応しております。
-      br.md-show
-      |お気軽にご連絡ください。
+      br
+      | お気軽にご連絡ください。
     .contact__buttons
-      a.common-button.common-button--contact.common-button--contact-red(href="#")
-        span.common-button__link-logo.common-button__link-logo--built
+      a.common-button.common-button--contact.common-button--contact-red(href="#" aria-label="施工のご相談")
+        span.common-button__link-logo.common-button__link-logo--built(aria-hidden="true")
         span.common-button__link-text 施工のご相談
-        span.link-arrow.common-button__link-arrow.link-arrow--recruit
-      a.common-button.common-button--contact.common-button--contact-black(href="#")
-        span.common-button__link-logo.common-button__link-logo--special
+        span.link-arrow.common-button__link-arrow.link-arrow--recruit(aria-hidden="true")
+      a.common-button.common-button--contact.common-button--contact-black(href="#" aria-label="特注制作のご相談")
+        span.common-button__link-logo.common-button__link-logo--special(aria-hidden="true")
         span.common-button__link-text 特注制作のご相談
-        span.link-arrow.common-button__link-arrow.link-arrow--recruit
+        span.link-arrow.common-button__link-arrow.link-arrow--recruit(aria-hidden="true")

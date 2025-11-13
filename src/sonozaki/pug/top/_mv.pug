@@ -1,21 +1,21 @@
-#top.mv.js-mv
+section#top.mv.js-mv(aria-labelledby="mv-heading")
   .mv__inner
-    .swiper.mv__swiper
+    .swiper.mv__swiper(aria-label="メインビジュアルスライダー" role="region")
       .swiper-wrapper.mv__wrapper
-        .swiper-slide.mv__slide
+        .swiper-slide.mv__slide(role="group" aria-label="スライド1")
           picture.mv__picture
-            source(media="(min-width: 768px)" srcset="/sonozaki/img/top/mv01-pc.png")
-            img.mv__img(src="/sonozaki/img/top/mv01.png" alt="ビルの上で作業員が作業している様子" width="375" height="611")
-        .swiper-slide.mv__slide
+            source(media="(min-width: 768px)" srcset="/sonozaki/img/top/mv01-pc.png" width="1366" height="668")
+            img.mv__img(src="/sonozaki/img/top/mv01-sp.png" alt="ビルの上で作業員が作業している様子" width="375" height="611" loading="lazy")
+        .swiper-slide.mv__slide(role="group" aria-label="スライド2")
           picture.mv__picture
-            source(media="(min-width: 768px)" srcset="/sonozaki/img/top/mv02-pc.png")
-            img.mv__img(src="/sonozaki/img/top/mv02.png" alt="地下鉄の建設現場で作業している様子" width="375" height="611")
-        .swiper-slide.mv__slide
+            source(media="(min-width: 768px)" srcset="/sonozaki/img/top/mv02-pc.png" width="1366" height="668")
+            img.mv__img(src="/sonozaki/img/top/mv02-sp.png" alt="地下鉄の建設現場で作業している様子" width="375" height="611" loading="lazy")
+        .swiper-slide.mv__slide(role="group" aria-label="スライド3")
           picture.mv__picture
-            source(media="(min-width: 768px)" srcset="/sonozaki/img/top/mv03-pc.png")
-            img.mv__img(src="/sonozaki/img/top/mv03.png" alt="男性が建設用の機械を操作している様子" width="375" height="611")
+            source(media="(min-width: 768px)" srcset="/sonozaki/img/top/mv03-pc.png" width="1366" height="668")
+            img.mv__img(src="/sonozaki/img/top/mv03-sp.png" alt="男性が建設用の機械を操作している様子" width="375" height="611" loading="lazy")
     .mv__title
-      h1.mv__title-main CHALLEMGE
+      h1#mv-heading.mv__title-main CHALLENGE 
         br
         | FROM 
         br.md-none
@@ -24,11 +24,11 @@
         span.mv__title-sub-text 社会の基礎を支え
       p.mv__title-sub 
         span.mv__title-sub-text 基礎から世界を変革する建設会社
-    .mv__news
+    aside.mv__news(aria-label="お知らせ")
       .mv__news-inner
         .mv__news-tag NEWS
         .mv__news-center-box
-          .mv__news-date 2025.11.05
+          time.mv__news-date(datetime="2025-11-05") 2025.11.05
           .mv__news-category お知らせ
           .mv__news-title 新サイトを公開しました。
-        a.mv__news-link-text.md-show(href="#") 
+        a.mv__news-link-text.md-show(href="#" aria-label="お知らせの詳細を見る") 

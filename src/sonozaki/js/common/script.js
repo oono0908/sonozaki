@@ -9,8 +9,12 @@ $(function () {
   // Drawerを開く
   function openDrawer() {
     $hamburger.addClass("is-active");
+    $hamburger.attr("aria-expanded", "true");
+    $hamburger.attr("aria-label", "メニューを閉じる");
     $header.addClass("is-drawer-open");
-    $drawer.addClass("is-active");
+    // $drawer.addClass("is-active");
+    $drawer.fadeIn(500);
+    $drawer.attr("aria-hidden", "false");
     $body.css("overflow", "hidden");
     isDrawerOpen = true;
   }
@@ -18,8 +22,12 @@ $(function () {
   // Drawerを閉じる
   function closeDrawer() {
     $hamburger.removeClass("is-active");
+    $hamburger.attr("aria-expanded", "false");
+    $hamburger.attr("aria-label", "メニューを開く");
     $header.removeClass("is-drawer-open");
-    $drawer.removeClass("is-active");
+    // $drawer.removeClass("is-active");
+    $drawer.fadeOut(500);
+    $drawer.attr("aria-hidden", "true");
     $body.css("overflow", "");
     isDrawerOpen = false;
   }
@@ -102,14 +110,13 @@ $(function () {
   });
 
   // pcのナビゲーションリンクをクリックしたらスクロール
-  $(".js-header__nav-link").on("click", function (e) {
+  $(".js-header__nav-link, .js-footer__nav-link").on("click", function (e) {
     e.preventDefault();
     const targetId = $(this).attr("href");
     setTimeout(function () {
       const $target = $(targetId);
       if ($target.length) {
         const headerHeight = $(".js-header").outerHeight();
-        console.log(headerHeight);
         const targetPosition = $target.offset().top - headerHeight;
         $("html, body").animate(
           {

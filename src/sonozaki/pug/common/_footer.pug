@@ -1,28 +1,30 @@
-.footer
+footer.footer(role="contentinfo")
   .footer__inner
-    nav.footer__nav
+    nav.footer__nav(aria-label="フッターナビゲーション")
       ul.footer__nav-items
         li.footer__nav-item
-          a.footer__nav-link(href="#") トップ
+          a.footer__nav-link.js-footer__nav-link(href="#top") トップ
         li.footer__nav-item
-          a.footer__nav-link(href="#") 事業内容
+          a.footer__nav-link.js-footer__nav-link(href="#service") 事業内容
         li.footer__nav-item
-          a.footer__nav-link(href="#") 園崎組について
+          a.footer__nav-link.js-footer__nav-link(href="#about") 園崎組について
         li.footer__nav-item
-          a.footer__nav-link(href="#") 園崎組の実績
+          a.footer__nav-link.js-footer__nav-link(href="#works") 園崎組の実績
       ul.footer__nav-items
         li.footer__nav-item
-          a.footer__nav-link(href="#") 採用
+          a.footer__nav-link.js-footer__nav-link(href="#recruit") 採用
         li.footer__nav-item
-          a.footer__nav-link(href="#") お問い合わせ
+          a.footer__nav-link.js-footer__nav-link(href="#contact") お問い合わせ
     .footer__info
       .footer__logo
-        a.footer__logo-link(href="#")
-          img(src="/sonozaki/img/common/logo-white.svg" alt="株式会社 園崎組" width="120" height="26")
-      ul.footer__info-items
-        li.footer__info-item 株式会社 園崎組
-        li.footer__info-item 〒102-0072 東京都千代田区九段北2-7-1 第20園崎ビル1F
-        li.footer__info-item TEL 000-0000-0000
-        li.footer__info-item FAX 000-0000-0000
+        a.footer__logo-link(href="#top" aria-label="トップページへ戻る")
+          img(src="/sonozaki/img/common/logo-white.svg" alt="株式会社 園崎組" width="120" height="26" loading="lazy")
+      address.footer__info-items
+        p.footer__info-item 株式会社 園崎組
+        p.footer__info-item 〒102-0072 東京都千代田区九段北2-7-1 第20園崎ビル1F
+        p.footer__info-item
+          | TEL 
+          a.footer__tel-link(href="tel:000-0000-0000" aria-label="電話番号 000-0000-0000") 000-0000-0000
+        p.footer__info-item FAX 000-0000-0000
   .footer__copy 
-    .footer__copy-inner Copyright&copy;SONOSAKI&nbsp;CO.LTD&nbsp;ALL&nbsp;Rights&nbsp;Reserved
+    p.footer__copy-inner Copyright&copy;SONOSAKI&nbsp;CO.LTD&nbsp;ALL&nbsp;Rights&nbsp;Reserved

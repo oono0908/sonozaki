@@ -1,9 +1,9 @@
 header.header.js-header
   .header__inner
     .header__logo
-      a.header__logo-link
-        img.header__logo-img(src="/sonozaki/img/common/logo-white.svg" alt="株式会社 園崎組" width="120" height="26")
-    .header__nav.lg-show
+      a.header__logo-link(href="#top" aria-label="トップページへ戻る")
+        img.header__logo-img(src="/sonozaki/img/common/logo-white.svg" alt="株式会社 園崎組" width="120" height="26" loading="lazy")
+    nav.header__nav.lg-show(aria-label="メインナビゲーション")
       ul.header__nav-list
         li.header__nav-item
           a.header__nav-link.js-header__nav-link(href="#top") トップ
@@ -23,7 +23,12 @@ header.header.js-header
         li.header__nav-item
           a.header__nav-link.js-header__nav-link(href="#contact") お問い合わせ
             span.header__nav-link-sub CONTACT
-    .header__hamburger.lg-none.js-header__hamburger
+    button.header__hamburger.lg-none.js-header__hamburger(
+      type="button"
+      aria-label="メニューを開く"
+      aria-expanded="false"
+      aria-controls="drawer-menu"
+    )
       span.header__hamburger-line
       span.header__hamburger-line
       span.header__hamburger-line
@@ -32,9 +37,9 @@ header.header.js-header
 header.header.header--white.js-header--white.js-header
   .header__inner
     .header__logo
-      a.header__logo-link
-        img.header__logo-img.js-header__logo-img(src="/sonozaki/img/common/logo-black.svg" alt="株式会社 園崎組" width="120" height="26")
-    .header__nav.lg-show
+      a.header__logo-link(href="#top" aria-label="トップページへ戻る")
+        img.header__logo-img.js-header__logo-img(src="/sonozaki/img/common/logo-black.svg" alt="株式会社 園崎組" width="120" height="26" loading="lazy")
+    nav.header__nav.lg-show(aria-label="メインナビゲーション")
       ul.header__nav-list
         li.header__nav-item.header__nav-item--black
           a.header__nav-link.header__nav-link--black.js-header__nav-link(href="#top") トップ
@@ -54,12 +59,21 @@ header.header.header--white.js-header--white.js-header
         li.header__nav-item.header__nav-item--black
           a.header__nav-link.header__nav-link--black.js-header__nav-link(href="#contact") お問い合わせ
             span.header__nav-link-sub.header__nav-link-sub--black CONTACT
-    .header__hamburger.lg-none.js-header__hamburger
+    button.header__hamburger.lg-none.js-header__hamburger(
+      type="button"
+      aria-label="メニューを開く"
+      aria-expanded="false"
+      aria-controls="drawer-menu"
+    )
       span.header__hamburger-line.header__hamburger-line--black
       span.header__hamburger-line.header__hamburger-line--black
       span.header__hamburger-line.header__hamburger-line--black
 
-.drawer.js-drawer
+nav.drawer.js-drawer(
+  id="drawer-menu"
+  aria-hidden="true"
+  aria-label="モバイルメニュー"
+)
   .drawer__inner
     ul.drawer__items
       li.drawer__item

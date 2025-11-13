@@ -7,7 +7,7 @@
     <meta name="format-detection" content="telephone=no">
     <!-- meta情報-->
     <title>株式会社 園崎組</title>
-    <meta name="description" content="私達のモットーは、 「社会基盤から世界をより良くする」こと。そのために最前線で国家規模のプロフェクトに参画することもあれば、 世界各国の技術者、研究者と共に次世代の建設機材の研究開発事業も 同時に行うことで、業界の進化の促進を担っています。">
+    <meta name="description" content="私達のモットーは、「社会基盤から世界をより良くする」こと。そのために最前線で国家規模のプロフェクトに参画することもあれば、 世界各国の技術者、研究者と共に次世代の建設機材の研究開発事業も 同時に行うことで、業界の進化の促進を担っています。">
     <meta name="keywords" content="園崎組,コンクリート,建設,機材,研究開発">
     <!-- ogp-->
     <meta property="og:title" content="株式会社 園崎組">
@@ -15,7 +15,7 @@
     <meta property="og:url" content="http://xs313226.xsrv.jp/sonozaki/">
     <meta property="og:image" content="http://xs313226.xsrv.jp/sonozaki/img/apple-touch-icon.png">
     <meta property="og:site_name" content="株式会社 園崎組">
-    <meta property="og:description" content="私達のモットーは、 「社会基盤から世界をより良くする」こと。そのために最前線で国家規模のプロフェクトに参画することもあれば、 世界各国の技術者、研究者と共に次世代の建設機材の研究開発事業も 同時に行うことで、業界の進化の促進を担っています。">
+    <meta property="og:description" content="私達のモットーは、「社会基盤から世界をより良くする」こと。そのために最前線で国家規模のプロフェクトに参画することもあれば、 世界各国の技術者、研究者と共に次世代の建設機材の研究開発事業も 同時に行うことで、業界の進化の促進を担っています。">
     <meta name="twitter:card" content="summary">
     <!-- ファビコン-->
     <link rel="icon" href="/sonozaki/img/common/favicon.ico">
@@ -26,14 +26,15 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&amp;family=Noto+Sans+JP:wght@100..900&amp;display=swap">
     <link rel="stylesheet" href="/sonozaki/css/common/reset.css" type="text/css">
     <link rel="stylesheet" href="/sonozaki/css/common/style.css" type="text/css">
-    <script src="https://code.jquery.com/jquery-3.3.1.js"></script>
+    <script src="https://code.jquery.com/jquery-3.3.1.js" defer></script>
+    <script src="https://unpkg.com/scrollreveal" defer></script>
     <script src="/sonozaki/js/common/script.js" defer></script>
   </head>
   <body>
     <header class="header js-header">
       <div class="header__inner">
-        <div class="header__logo"><a class="header__logo-link"><img class="header__logo-img" src="/sonozaki/img/common/logo-white.svg" alt="株式会社 園崎組" width="120" height="26"></a></div>
-        <div class="header__nav lg-show">
+        <div class="header__logo"><a class="header__logo-link" href="#top" aria-label="トップページへ戻る"><img class="header__logo-img" src="/sonozaki/img/common/logo-white.svg" alt="株式会社 園崎組" width="120" height="26" loading="lazy"></a></div>
+        <nav class="header__nav lg-show" aria-label="メインナビゲーション">
           <ul class="header__nav-list">
             <li class="header__nav-item"><a class="header__nav-link js-header__nav-link" href="#top">トップ<span class="header__nav-link-sub">TOP</span></a></li>
             <li class="header__nav-item"><a class="header__nav-link js-header__nav-link" href="#service">事業内容<span class="header__nav-link-sub">SERVICES</span></a></li>
@@ -42,14 +43,14 @@
             <li class="header__nav-item"><a class="header__nav-link js-header__nav-link" href="#recruit">採用情報<span class="header__nav-link-sub">RECRUIT</span></a></li>
             <li class="header__nav-item"><a class="header__nav-link js-header__nav-link" href="#contact">お問い合わせ<span class="header__nav-link-sub">CONTACT</span></a></li>
           </ul>
-        </div>
-        <div class="header__hamburger lg-none js-header__hamburger"><span class="header__hamburger-line"></span><span class="header__hamburger-line"></span><span class="header__hamburger-line"></span></div>
+        </nav>
+        <button class="header__hamburger lg-none js-header__hamburger" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="drawer-menu"><span class="header__hamburger-line"></span><span class="header__hamburger-line"></span><span class="header__hamburger-line"></span></button>
       </div>
     </header><!-- mvを超えた後に表示するヘッダー -->
     <header class="header header--white js-header--white js-header">
       <div class="header__inner">
-        <div class="header__logo"><a class="header__logo-link"><img class="header__logo-img js-header__logo-img" src="/sonozaki/img/common/logo-black.svg" alt="株式会社 園崎組" width="120" height="26"></a></div>
-        <div class="header__nav lg-show">
+        <div class="header__logo"><a class="header__logo-link" href="#top" aria-label="トップページへ戻る"><img class="header__logo-img js-header__logo-img" src="/sonozaki/img/common/logo-black.svg" alt="株式会社 園崎組" width="120" height="26" loading="lazy"></a></div>
+        <nav class="header__nav lg-show" aria-label="メインナビゲーション">
           <ul class="header__nav-list">
             <li class="header__nav-item header__nav-item--black"><a class="header__nav-link header__nav-link--black js-header__nav-link" href="#top">トップ<span class="header__nav-link-sub header__nav-link-sub--black">TOP</span></a></li>
             <li class="header__nav-item header__nav-item--black"><a class="header__nav-link header__nav-link--black js-header__nav-link" href="#service">事業内容<span class="header__nav-link-sub header__nav-link-sub--black">SERVICES</span></a></li>
@@ -58,11 +59,11 @@
             <li class="header__nav-item header__nav-item--black"><a class="header__nav-link header__nav-link--black js-header__nav-link" href="#recruit">採用情報<span class="header__nav-link-sub header__nav-link-sub--black">RECRUIT</span></a></li>
             <li class="header__nav-item header__nav-item--black"><a class="header__nav-link header__nav-link--black js-header__nav-link" href="#contact">お問い合わせ<span class="header__nav-link-sub header__nav-link-sub--black">CONTACT</span></a></li>
           </ul>
-        </div>
-        <div class="header__hamburger lg-none js-header__hamburger"><span class="header__hamburger-line header__hamburger-line--black"></span><span class="header__hamburger-line header__hamburger-line--black"></span><span class="header__hamburger-line header__hamburger-line--black"></span></div>
+        </nav>
+        <button class="header__hamburger lg-none js-header__hamburger" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="drawer-menu"><span class="header__hamburger-line header__hamburger-line--black"></span><span class="header__hamburger-line header__hamburger-line--black"></span><span class="header__hamburger-line header__hamburger-line--black"></span></button>
       </div>
     </header>
-    <div class="drawer js-drawer">
+    <nav class="drawer js-drawer" id="drawer-menu" aria-hidden="true" aria-label="モバイルメニュー">
       <div class="drawer__inner">
         <ul class="drawer__items">
           <li class="drawer__item"><a class="drawer__link js-drawer__link" href="#top"> <span class="drawer__link-text">トップ</span><span class="drawer__link-sub">TOP</span></a></li>
@@ -73,34 +74,34 @@
           <li class="drawer__item"><a class="drawer__link js-drawer__link" href="#contact"> <span class="drawer__link-text">お問い合わせ</span><span class="drawer__link-sub">CONTACT</span></a></li>
         </ul>
       </div>
-    </div>
-    <div class="footer">
+    </nav>
+    <footer class="footer" role="contentinfo">
       <div class="footer__inner">
-        <nav class="footer__nav">
+        <nav class="footer__nav" aria-label="フッターナビゲーション">
           <ul class="footer__nav-items">
-            <li class="footer__nav-item"><a class="footer__nav-link" href="#">トップ</a></li>
-            <li class="footer__nav-item"><a class="footer__nav-link" href="#">事業内容</a></li>
-            <li class="footer__nav-item"><a class="footer__nav-link" href="#">園崎組について</a></li>
-            <li class="footer__nav-item"><a class="footer__nav-link" href="#">園崎組の実績</a></li>
+            <li class="footer__nav-item"><a class="footer__nav-link js-footer__nav-link" href="#top">トップ</a></li>
+            <li class="footer__nav-item"><a class="footer__nav-link js-footer__nav-link" href="#service">事業内容</a></li>
+            <li class="footer__nav-item"><a class="footer__nav-link js-footer__nav-link" href="#about">園崎組について</a></li>
+            <li class="footer__nav-item"><a class="footer__nav-link js-footer__nav-link" href="#works">園崎組の実績</a></li>
           </ul>
           <ul class="footer__nav-items">
-            <li class="footer__nav-item"><a class="footer__nav-link" href="#">採用</a></li>
-            <li class="footer__nav-item"><a class="footer__nav-link" href="#">お問い合わせ</a></li>
+            <li class="footer__nav-item"><a class="footer__nav-link js-footer__nav-link" href="#recruit">採用</a></li>
+            <li class="footer__nav-item"><a class="footer__nav-link js-footer__nav-link" href="#contact">お問い合わせ</a></li>
           </ul>
         </nav>
         <div class="footer__info">
-          <div class="footer__logo"><a class="footer__logo-link" href="#"><img src="/sonozaki/img/common/logo-white.svg" alt="株式会社 園崎組" width="120" height="26"></a></div>
-          <ul class="footer__info-items">
-            <li class="footer__info-item">株式会社 園崎組</li>
-            <li class="footer__info-item">〒102-0072 東京都千代田区九段北2-7-1 第20園崎ビル1F</li>
-            <li class="footer__info-item">TEL 000-0000-0000</li>
-            <li class="footer__info-item">FAX 000-0000-0000</li>
-          </ul>
+          <div class="footer__logo"><a class="footer__logo-link" href="#top" aria-label="トップページへ戻る"><img src="/sonozaki/img/common/logo-white.svg" alt="株式会社 園崎組" width="120" height="26" loading="lazy"></a></div>
+          <address class="footer__info-items">
+            <p class="footer__info-item">株式会社 園崎組</p>
+            <p class="footer__info-item">〒102-0072 東京都千代田区九段北2-7-1 第20園崎ビル1F</p>
+            <p class="footer__info-item">TEL <a class="footer__tel-link" href="tel:000-0000-0000" aria-label="電話番号 000-0000-0000">000-0000-0000</a></p>
+            <p class="footer__info-item">FAX 000-0000-0000</p>
+          </address>
         </div>
       </div>
       <div class="footer__copy"> 
-        <div class="footer__copy-inner">Copyright&copy;SONOSAKI&nbsp;CO.LTD&nbsp;ALL&nbsp;Rights&nbsp;Reserved</div>
+        <p class="footer__copy-inner">Copyright&copy;SONOSAKI&nbsp;CO.LTD&nbsp;ALL&nbsp;Rights&nbsp;Reserved</p>
       </div>
-    </div>
+    </footer>
   </body>
 </html>
