@@ -543,7 +543,7 @@ about
 }
 @media screen and (min-width: 768px) {
   .about {
-    background-image: url(/sonozaki/img/top/about-bg-pc.jpg);
+    background-image: url(/sonozaki/img/top/about-bg-pc.webp);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -937,14 +937,14 @@ recruit
 contact
 ========================================================= */
 .contact {
-  background-image: url(/sonozaki/img/top/contact-sp.jpg);
+  background-image: url(/sonozaki/img/top/contact-sp.webp);
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 }
 @media screen and (min-width: 768px) {
   .contact {
-    background-image: url(/sonozaki/img/top/contact-bg-pc.jpg);
+    background-image: url(/sonozaki/img/top/contact-bg-pc.webp);
   }
 }
 

@@ -156,3 +156,16 @@ $(function () {
     $headerWhite.toggleClass("is-active", isActive);
   });
 });
+
+window.addEventListener("DOMContentLoaded", function () {
+  let stylesheets = [
+    "/sonozaki/css/common/reset.min.css",
+    "/sonozaki/css/common/style.min.css",
+    "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css",
+    "/sonozaki/css/top/style.min.css",
+  ];
+  let loadedCount = 0;
+  function checkAllStylesLoaded() { loadedCount++; if (loadedCount === stylesheets.length) {}; }
+  stylesheets.forEach(function (href) { var link = document.createElement("link"); link.rel = "stylesheet"; link.href = href; link.onload = checkAllStylesLoaded; link.onerror = () => console.warn(`Failed to load stylesheet: ${href}`); document.head.appendChild(link); });
+});
+

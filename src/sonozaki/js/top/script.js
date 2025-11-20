@@ -2,6 +2,8 @@ $(function () {
   const swiper = new Swiper(".mv__swiper", {
     loop: true, // 無限ループ
     effect: "fade", // フェード切替
+    preloadImages: true,
+    lazy: false,
     fadeEffect: {
       crossFade: true, // 前後スライドをクロスフェード
     },
